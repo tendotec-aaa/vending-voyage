@@ -1,6 +1,6 @@
 {
   "sidebar": {
-    "appName": "Vending ERP..",
+    "appName": "Vending ERP",
     "appSubtitle": "Centro de Operaciones",
     "dashboard": "Panel Principal",
     "myDashboard": "Mi Panel",
@@ -855,5 +855,18 @@
     "title": "404",
     "message": "¡Ups! Página no encontrada",
     "returnHome": "Volver al Inicio"
+  },
+  "shell": {
+    "workspace": "Espacio de trabajo",
+    "navigation": "Navegación",
+    "toggleNavigation": "Mostrar u ocultar navegación",
+    "accountMenu": "Menú de cuenta",
+    "user": "Usuario",
+    "spanish": "Español",
+    "english": "English",
+    "companySignature": "XCI · Tendotec",
+    "accountAccess": "Acceso a la cuenta",
+    "showPassword": "Mostrar contraseña",
+    "hidePassword": "Ocultar contraseña"
   }
 }
