@@ -37,7 +37,7 @@ import { useAuth } from "@/hooks/useAuth";
 import { useUserRole } from "@/hooks/useUserRole";
 import { useTranslation } from "react-i18next";
 import { useMaintenanceTickets } from "@/hooks/useMaintenanceTickets";
-import xciLogo from "@/assets/xci-logo.png.asset.json";
+import { BrandLogo } from "@/components/brand/BrandLogo";
 
 export function AppSidebar() {
   const location = useLocation();
@@ -73,9 +73,8 @@ export function AppSidebar() {
     <Sidebar className="border-r border-sidebar-border">
       <SidebarHeader className="p-6 border-b border-sidebar-border">
         <div className="flex items-center gap-3">
-          <img src={xciLogo.url} alt="XCI" className="w-12 h-12 rounded-md object-cover" />
-          <div>
-            <h1 className="font-semibold text-lg text-sidebar-accent-foreground">{t('sidebar.appName')}</h1>
+          <div className="space-y-2">
+            <BrandLogo className="w-24" />
             <p className="text-xs text-sidebar-foreground">{t('sidebar.appSubtitle')}</p>
           </div>
         </div>

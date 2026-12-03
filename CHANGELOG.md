@@ -3,6 +3,7 @@
 Newest first · Lo más reciente primero.
 
 ## 2026-12
+- Clean redesign: open sign-in/sign-up screens with top bar and footer, transparent XCI logo, breadcrumb top bar with language and account menus, fixed and coloured dashboard icons. / Rediseño limpio: pantallas de ingreso y registro abiertas, logo XCI transparente, barra superior con ruta, idioma y cuenta, iconos del panel corregidos y con color.
 - XCI brand: navy sidebar, magenta accents, white cards, logo on sidebar and sign-in, pending-ticket counter. / Marca XCI: menú marino, acentos magenta, tarjetas blancas, logo y contador de tickets.
 - Full bilingual documentation set (README, docs/en, docs/es). / Documentación completa bilingüe.
 - Fixed missing permissions on location assignments; users now appear in User Assignments. / Corregidos permisos de asignación de ubicaciones; los usuarios ya aparecen.

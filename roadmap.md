@@ -1,3 +1,4 @@
 - [x] Finish documentation overhaul (READMEs, CHANGELOG, CONTRIBUTING, AGENTS.md)
 - [x] XCI brand: colours, logo, sidebar, sign-in screens
-- [ ] XCI later phases: sidebar regrouping, breadcrumbs, dashboard/visit/profitability redesigns, skeletons
+- [x] Clean redesign from Vending ERP 3_10_2026: auth screens, transparent logo, breadcrumb top bar, dashboard icons
+- [ ] XCI later phases: sidebar regrouping, dashboard/visit/profitability redesigns, skeletons

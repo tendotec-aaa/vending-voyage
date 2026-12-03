@@ -3,7 +3,7 @@ import { Badge } from "@/components/ui/badge";
 import { Switch } from "@/components/ui/switch";
 import { Label } from "@/components/ui/label";
 import { Skeleton } from "@/components/ui/skeleton";
-import { Trophy } from "lucide-react";
+import { Trophy, Medal } from "lucide-react";
 
 export interface LeaderboardItem {
   name: string;
@@ -37,7 +37,7 @@ export function Leaderboard({
   return (
     <Card className="p-6 bg-card border-border">
       <div className="flex items-center justify-between mb-4">
-        <h3 className="text-lg font-semibold text-foreground">{title}</h3>
+        <h3 className="text-lg font-semibold text-foreground flex items-center gap-2"><span className="grid h-8 w-8 place-items-center rounded-lg bg-violet-50 text-violet-600"><Medal className="h-4 w-4" /></span>{title}</h3>
         <div className="flex items-center gap-2">
           <Label htmlFor={`lb-${title}`} className="text-xs text-muted-foreground">
             {period === "weekly" ? "Weekly" : "Monthly"}

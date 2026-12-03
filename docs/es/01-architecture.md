@@ -50,5 +50,7 @@ Los tokens están en `src/index.css` y `tailwind.config.ts`.
 | `--sidebar-background` | Azul marino #090D24 | Menú lateral |
 | `success` / `warning` / `danger` | #059669 / #D97706 / #DC2626 | Utilidad, pendientes/sin visitar, stock negativo |
 - Radio 0.5rem; utilidad `.tabular` para números; `.bg-gradient-brand` (marino → morado) en pantallas de acceso.
-- Logo XCI: `src/assets/xci-logo.png.asset.json` (menú, inicio de sesión, registro); favicon `public/favicon.png`.
+- Logo XCI: transparente `src/assets/xci-logo-transparent.png.asset.json`, mostrado por `BrandLogo` (menú, barra superior de ingreso); favicon `public/favicon.png`.
+- Estructura: la barra superior de `AppLayout` muestra la ruta (Espacio de trabajo › página), `LanguageMenu` (ES/EN), notificaciones y menú de cuenta (perfil, configuración, cerrar sesión). Ingreso y Registro usan `AuthLayout` (encabezado con logo, formulario centrado, pie).
+- Las tarjetas KPI del panel usan insignias de icono con color (esmeralda ingresos, magenta semanal, ámbar máquinas, violeta puntos, celeste ARPM, rojo desabasto); cada título de tarjeta del panel lleva un icono.
 - El menú muestra un contador ámbar de tickets de mantenimiento pendientes.

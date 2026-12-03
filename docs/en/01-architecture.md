@@ -50,5 +50,7 @@ Tokens live in `src/index.css` and `tailwind.config.ts`.
 | `--sidebar-background` | Midnight navy #090D24 | Sidebar |
 | `success` / `warning` / `danger` | #059669 / #D97706 / #DC2626 | Profit, stale/pending, negative stock |
 - Radius 0.5rem; `.tabular` utility for numbers; `.bg-gradient-brand` (navy → purple) for auth screens.
-- XCI logo: `src/assets/xci-logo.png.asset.json` (sidebar, login, signup); favicon `public/favicon.png`.
+- XCI logo: transparent `src/assets/xci-logo-transparent.png.asset.json`, rendered by `BrandLogo` (sidebar, auth top bar); favicon `public/favicon.png`.
+- Shell: `AppLayout` top bar shows breadcrumbs (Workspace › page), `LanguageMenu` (ES/EN), notifications and an account menu (profile, settings, sign out). Login and Signup use `AuthLayout` (logo header, centered form, footer).
+- Dashboard KPI cards use tinted icon badges (emerald revenue, magenta weekly, amber machines, violet spots, sky ARPM, red stockout); every dashboard card title carries an icon.
 - Sidebar shows an amber counter of pending maintenance tickets.

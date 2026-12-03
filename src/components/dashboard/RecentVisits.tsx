@@ -1,7 +1,7 @@
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Skeleton } from "@/components/ui/skeleton";
-import { MapPin, Clock, User } from "lucide-react";
+import { MapPin, Clock, User, ClipboardCheck } from "lucide-react";
 import { formatDistanceToNow } from "date-fns";
 import { useNavigate } from "react-router-dom";
 
@@ -25,7 +25,7 @@ export function RecentVisits({ visits, isLoading }: RecentVisitsProps) {
   return (
     <Card className="p-6 bg-card border-border">
       <div className="flex items-center justify-between mb-6">
-        <h3 className="text-lg font-semibold text-foreground">Recent Visits</h3>
+        <h3 className="text-lg font-semibold text-foreground flex items-center gap-2"><span className="grid h-8 w-8 place-items-center rounded-lg bg-sky-50 text-sky-600"><ClipboardCheck className="h-4 w-4" /></span>Recent Visits</h3>
         <button
           className="text-sm text-primary hover:underline"
           onClick={() => navigate("/visits")}

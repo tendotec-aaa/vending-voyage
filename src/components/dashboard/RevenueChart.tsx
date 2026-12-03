@@ -1,3 +1,4 @@
+import { LineChart } from "lucide-react";
 import { Card } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/skeleton";
 import { AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from "recharts";
@@ -13,7 +14,7 @@ export function RevenueChart({ data, weekTotal, isLoading }: RevenueChartProps) 
     <Card className="p-6 bg-card border-border">
       <div className="flex items-center justify-between mb-6">
         <div>
-          <h3 className="text-lg font-semibold text-foreground">Weekly Revenue</h3>
+          <h3 className="text-lg font-semibold text-foreground flex items-center gap-2"><span className="grid h-8 w-8 place-items-center rounded-lg bg-emerald-50 text-emerald-600"><LineChart className="h-4 w-4" /></span>Weekly Revenue</h3>
           <p className="text-sm text-muted-foreground">Revenue performance this week</p>
         </div>
         <div className="text-right">

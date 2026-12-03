@@ -3,7 +3,7 @@ import { supabase } from '@/integrations/supabase/client';
 import { Card } from '@/components/ui/card';
 import { Progress } from '@/components/ui/progress';
 import { Badge } from '@/components/ui/badge';
-import { Truck, Loader2 } from 'lucide-react';
+import { Truck, Loader2, Route } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 import { startOfDay, endOfDay } from 'date-fns';
 
@@ -102,7 +102,7 @@ export function LatestRoutes() {
   return (
     <Card className="p-6 bg-card border-border">
       <div className="flex items-center justify-between mb-4">
-        <h3 className="text-lg font-semibold text-foreground">Latest Routes</h3>
+        <h3 className="text-lg font-semibold text-foreground flex items-center gap-2"><span className="grid h-8 w-8 place-items-center rounded-lg bg-primary/10 text-primary"><Route className="h-4 w-4" /></span>Latest Routes</h3>
         <button
           onClick={() => navigate('/routes')}
           className="text-sm text-primary hover:underline"

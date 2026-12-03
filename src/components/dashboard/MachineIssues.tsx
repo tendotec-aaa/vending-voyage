@@ -3,7 +3,7 @@ import { Badge } from "@/components/ui/badge";
 import { Switch } from "@/components/ui/switch";
 import { Label } from "@/components/ui/label";
 import { Skeleton } from "@/components/ui/skeleton";
-import { AlertTriangle, Clock, CheckCircle } from "lucide-react";
+import { AlertTriangle, Clock, CheckCircle, Wrench } from "lucide-react";
 import { formatDistanceToNow } from "date-fns";
 
 interface Ticket {
@@ -89,7 +89,7 @@ export function MachineIssues({
   return (
     <Card className="p-6 bg-card border-border">
       <div className="flex items-center justify-between mb-4">
-        <h3 className="text-lg font-semibold text-foreground">Machine Issues</h3>
+        <h3 className="text-lg font-semibold text-foreground flex items-center gap-2"><span className="grid h-8 w-8 place-items-center rounded-lg bg-amber-50 text-amber-600"><Wrench className="h-4 w-4" /></span>Machine Issues</h3>
         <div className="flex items-center gap-2">
           <Label htmlFor="issues-period" className="text-xs text-muted-foreground">
             {period === "weekly" ? "Weekly" : "Monthly"}

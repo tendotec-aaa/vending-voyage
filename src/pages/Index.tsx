@@ -9,7 +9,7 @@ import { LatestRoutes } from "@/components/dashboard/LatestRoutes";
 import { DashboardAlerts } from "@/components/dashboard/DashboardAlerts";
 import { Leaderboard } from "@/components/dashboard/Leaderboard";
 import { useDashboardStats } from "@/hooks/useDashboardStats";
-import { DollarSign, TrendingUp, Truck, MapPin, Calculator, AlertTriangle } from "lucide-react";
+import { Wallet, TrendingUp, Cpu, MapPin, Gauge, PackageX } from "lucide-react";
 import { useTranslation } from "react-i18next";
 
 const Index = () => {
@@ -48,7 +48,7 @@ const Index = () => {
           value={fmtCurrency(stats.monthlyRevenue?.current ?? 0)}
           change={stats.monthlyRevenue ? `${fmtPct(stats.monthlyRevenue.pctChange)} ${t('dashboard.vsLastMonth')}` : undefined}
           changeType={stats.monthlyRevenue ? (stats.monthlyRevenue.pctChange > 0 ? "positive" : stats.monthlyRevenue.pctChange < 0 ? "negative" : "neutral") : "neutral"}
-          icon={DollarSign} iconColor="text-emerald-600" loading={stats.isLoadingMonthly}
+          icon={Wallet} iconColor="text-emerald-600" loading={stats.isLoadingMonthly}
         />
         <KPICard
           title={t('dashboard.weeklyRevenue')}
@@ -61,7 +61,7 @@ const Index = () => {
           title={t('dashboard.activeMachines')}
           value={String(stats.activeMachines?.deployed ?? 0)}
           change={stats.activeMachines ? t('dashboard.totalInFleet', { count: stats.activeMachines.total }) : undefined}
-          changeType="neutral" icon={Truck} iconColor="text-amber-600" loading={stats.isLoadingMachines}
+          changeType="neutral" icon={Cpu} iconColor="text-amber-600" loading={stats.isLoadingMachines}
         />
         <KPICard
           title={t('dashboard.activeSpots')}
@@ -74,14 +74,14 @@ const Index = () => {
           value={fmtCurrency(stats.arpm)}
           change={`${fmtPct(stats.arpmPctChange)} ${t('dashboard.vsLastMonth')}`}
           changeType={stats.arpmPctChange > 0 ? "positive" : stats.arpmPctChange < 0 ? "negative" : "neutral"}
-          icon={Calculator} iconColor="text-primary" loading={stats.isLoadingMonthly || stats.isLoadingMachines}
+          icon={Gauge} iconColor="text-sky-600" loading={stats.isLoadingMonthly || stats.isLoadingMachines}
         />
         <KPICard
           title={t('dashboard.stockoutRisk')}
           value={String(stats.stockoutRiskCount)}
           change={t('dashboard.slotsBelowUnits')}
           changeType={stats.stockoutRiskCount > 0 ? "negative" : "neutral"}
-          icon={AlertTriangle} iconColor="text-destructive" loading={stats.isLoadingCriticalSlots}
+          icon={PackageX} iconColor="text-destructive" loading={stats.isLoadingCriticalSlots}
         />
       </div>
 

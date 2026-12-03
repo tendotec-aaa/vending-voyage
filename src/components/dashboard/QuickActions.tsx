@@ -1,6 +1,6 @@
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Layers, ClipboardList, Package, AlertTriangle } from "lucide-react";
+import { Layers, ClipboardList, Package, AlertTriangle, Zap } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 
@@ -10,7 +10,7 @@ export function QuickActions() {
 
   return (
     <Card className="p-6 bg-card border-border">
-      <h3 className="text-lg font-semibold text-foreground mb-4">{t('quickActions.title')}</h3>
+      <h3 className="text-lg font-semibold text-foreground mb-4 flex items-center gap-2"><span className="grid h-8 w-8 place-items-center rounded-lg bg-primary/10 text-primary"><Zap className="h-4 w-4" /></span>{t('quickActions.title')}</h3>
       <div className="grid grid-cols-2 gap-3">
         <Button 
           onClick={() => navigate("/visits/new")}
