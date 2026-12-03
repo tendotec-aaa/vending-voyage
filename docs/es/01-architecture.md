@@ -54,3 +54,4 @@ Los tokens están en `src/index.css` y `tailwind.config.ts`.
 - Estructura: la barra superior de `AppLayout` muestra la ruta (Espacio de trabajo › página), `LanguageMenu` (ES/EN), notificaciones y menú de cuenta (perfil, configuración, cerrar sesión). Ingreso y Registro usan `AuthLayout` (encabezado con logo, formulario centrado, pie).
 - Las tarjetas KPI del panel usan insignias de icono con color (esmeralda ingresos, magenta semanal, ámbar máquinas, violeta puntos, celeste ARPM, rojo desabasto); cada título de tarjeta del panel lleva un icono.
 - El menú muestra un contador ámbar de tickets de mantenimiento pendientes.
+- Los grupos del menú lateral se pliegan, el menú tiene una barra de desplazamiento fina y la tarjeta de perfil inferior abre el perfil y permite salir. Fuente: IBM Plex Sans (IBM Plex Mono para código).

@@ -54,3 +54,4 @@ Tokens live in `src/index.css` and `tailwind.config.ts`.
 - Shell: `AppLayout` top bar shows breadcrumbs (Workspace › page), `LanguageMenu` (ES/EN), notifications and an account menu (profile, settings, sign out). Login and Signup use `AuthLayout` (logo header, centered form, footer).
 - Dashboard KPI cards use tinted icon badges (emerald revenue, magenta weekly, amber machines, violet spots, sky ARPM, red stockout); every dashboard card title carries an icon.
 - Sidebar shows an amber counter of pending maintenance tickets.
+- Sidebar groups are collapsible, the menu has a thin scrollbar, and the bottom profile card links to the profile and signs out. Font: IBM Plex Sans (IBM Plex Mono for code).

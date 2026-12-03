@@ -1,6 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap");
-@import url("https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600;700&display=swap");
-@import url("https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap");
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -43,7 +41,8 @@ All colors MUST be HSL.
 
     --sidebar-background: 231 60% 9%;
 
-    --sidebar-foreground: 215 20% 65%;
+    --sidebar-foreground: 220 25% 94%;
+    --sidebar-muted: 224 18% 70%;
 
     --sidebar-primary: 303 82% 47%;
 
@@ -69,11 +68,11 @@ All colors MUST be HSL.
 
     --sidebar: 231 60% 9%;
 
-    --font-sans: 'Lato', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
+    --font-sans: 'IBM Plex Sans', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
 
     --font-serif: 'EB Garamond', ui-serif, Georgia, Cambria, 'Times New Roman', Times, serif;
 
-    --font-mono: 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
+    --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace;
 
     --shadow-2xs: 0 1px 3px 0px hsl(0 0% 0% / 0.05);
 
@@ -131,6 +130,7 @@ All colors MUST be HSL.
     --ring: 234 89% 73%;
     --sidebar-background: 240 5.9% 10%;
     --sidebar-foreground: 0 0% 98%;
+    --sidebar-muted: 224 18% 70%;
     --sidebar-primary: 234 89% 73%;
     --sidebar-primary-foreground: 243 47% 20%;
     --sidebar-accent: 255 91% 76%;
@@ -167,4 +167,10 @@ All colors MUST be HSL.
 @layer utilities {
   .tabular { font-variant-numeric: tabular-nums; }
   .bg-gradient-brand { background-image: var(--gradient-brand); }
+}
+
+@layer components {
+  [data-sidebar='content'] { scrollbar-width: thin; scrollbar-color: hsl(var(--sidebar-border)) transparent; }
+  [data-sidebar='content']::-webkit-scrollbar { width: 6px; }
+  [data-sidebar='content']::-webkit-scrollbar-thumb { background: hsl(var(--sidebar-border)); border-radius: 9999px; }
 }

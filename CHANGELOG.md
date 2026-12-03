@@ -3,6 +3,7 @@
 Newest first · Lo más reciente primero.
 
 ## 2026-12
+- Sidebar redesign: collapsible groups, thin scrollbar, close button on mobile, profile card with sign-out; app font changed to IBM Plex Sans. / Menú lateral rediseñado: grupos plegables, barra de desplazamiento fina, botón de cierre en móvil, tarjeta de perfil con salir; fuente IBM Plex Sans.
 - Clean redesign: open sign-in/sign-up screens with top bar and footer, transparent XCI logo, breadcrumb top bar with language and account menus, fixed and coloured dashboard icons. / Rediseño limpio: pantallas de ingreso y registro abiertas, logo XCI transparente, barra superior con ruta, idioma y cuenta, iconos del panel corregidos y con color.
 - XCI brand: navy sidebar, magenta accents, white cards, logo on sidebar and sign-in, pending-ticket counter. / Marca XCI: menú marino, acentos magenta, tarjetas blancas, logo y contador de tickets.
 - Full bilingual documentation set (README, docs/en, docs/es). / Documentación completa bilingüe.
