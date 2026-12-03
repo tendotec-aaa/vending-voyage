@@ -11,63 +11,63 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    --background: 0 0% 96%;
-    --foreground: 0 0% 9%;
+    --background: 210 40% 98%;
+    --foreground: 222 47% 11%;
 
-    --card: 0 0% 98%;
-    --card-foreground: 0 0% 9%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
 
-    --popover: 0 0% 89%;
-    --popover-foreground: 0 0% 9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
 
-    --primary: 243 75% 58%;
-    --primary-foreground: 225 100% 96%;
+    --primary: 303 82% 47%;
+    --primary-foreground: 0 0% 100%;
 
-    --secondary: 0 0% 32%;
-    --secondary-foreground: 0 0% 98%;
+    --secondary: 214 32% 91%;
+    --secondary-foreground: 222 47% 11%;
 
-    --muted: 0 0% 63%;
-    --muted-foreground: 0 0% 9%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 35%;
 
-    --accent: 250 100% 97%;
-    --accent-foreground: 258 89% 66%;
+    --accent: 303 80% 96%;
+    --accent-foreground: 303 82% 35%;
 
-    --destructive: 0 72% 50%;
-    --destructive-foreground: 0 85% 97%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
 
-    --border: 0 0% 83%;
-    --input: 0 0% 83%;
-    --ring: 243 75% 58%;
+    --border: 214 32% 91%;
+    --input: 214 32% 85%;
+    --ring: 303 82% 47%;
 
-    --radius: 1.25rem;
+    --radius: 0.5rem;
 
-    --sidebar-background: 0 0% 98%;
+    --sidebar-background: 231 60% 9%;
 
-    --sidebar-foreground: 0 0% 9%;
+    --sidebar-foreground: 215 20% 65%;
 
-    --sidebar-primary: 243 75% 58%;
+    --sidebar-primary: 303 82% 47%;
 
-    --sidebar-primary-foreground: 225 100% 96%;
+    --sidebar-primary-foreground: 0 0% 100%;
 
-    --sidebar-accent: 0 0% 32%;
+    --sidebar-accent: 270 50% 18%;
 
-    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-accent-foreground: 0 0% 100%;
 
-    --sidebar-border: 0 0% 83%;
+    --sidebar-border: 231 40% 18%;
 
-    --sidebar-ring: 243 75% 58%;
+    --sidebar-ring: 303 82% 47%;
 
-    --chart-1: 234 89% 73%;
+    --chart-1: 303 82% 47%;
 
-    --chart-2: 255 91% 76%;
+    --chart-2: 270 70% 55%;
 
-    --chart-3: 270 95% 75%;
+    --chart-3: 160 94% 30%;
 
-    --chart-4: 238 83% 66%;
+    --chart-4: 32 95% 44%;
 
-    --chart-5: 0 0% 45%;
+    --chart-5: 215 16% 47%;
 
-    --sidebar: 0 0% 98%;
+    --sidebar: 231 60% 9%;
 
     --font-sans: 'Lato', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
 
@@ -77,7 +77,7 @@ All colors MUST be HSL.
 
     --shadow-2xs: 0 1px 3px 0px hsl(0 0% 0% / 0.05);
 
-    --shadow-xs: 0 1px 3px 0px hsl(0 0% 0% / 0.05);
+    --shadow-xs: 0 1px 2px 0 rgb(0 0 0 / 0.05);
 
     --shadow-sm: 0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 1px 2px -1px hsl(0 0% 0% / 0.1);
 
@@ -94,6 +94,11 @@ All colors MUST be HSL.
     --tracking-normal: 0em;
 
     --spacing: 0.25rem;
+
+    --success: 161 94% 30%;
+    --warning: 32 95% 44%;
+    --danger: 0 72% 51%;
+    --gradient-brand: linear-gradient(180deg, hsl(231 75% 8%), hsl(280 80% 22%));
   }
 
   .dark {
@@ -157,4 +162,9 @@ All colors MUST be HSL.
   body {
     @apply bg-background text-foreground;
   }
+}
+
+@layer utilities {
+  .tabular { font-variant-numeric: tabular-nums; }
+  .bg-gradient-brand { background-image: var(--gradient-brand); }
 }

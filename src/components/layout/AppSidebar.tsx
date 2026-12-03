@@ -36,6 +36,8 @@ import {
 import { useAuth } from "@/hooks/useAuth";
 import { useUserRole } from "@/hooks/useUserRole";
 import { useTranslation } from "react-i18next";
+import { useMaintenanceTickets } from "@/hooks/useMaintenanceTickets";
+import xciLogo from "@/assets/xci-logo.png.asset.json";
 
 export function AppSidebar() {
   const location = useLocation();
@@ -43,6 +45,8 @@ export function AppSidebar() {
   const { user, signOut } = useAuth();
   const { isAdmin, isAccountant, isOperator, hasFinancialAccess, isLoading } = useUserRole();
   const { t } = useTranslation();
+  const { stats: ticketStats } = useMaintenanceTickets();
+  const openTickets = ticketStats?.pending ?? 0;
 
   const isActive = (url: string) => {
     if (url === "/") return location.pathname === "/";
@@ -69,12 +73,10 @@ export function AppSidebar() {
     <Sidebar className="border-r border-sidebar-border">
       <SidebarHeader className="p-6 border-b border-sidebar-border">
         <div className="flex items-center gap-3">
-          <div className="w-10 h-10 rounded-lg bg-primary flex items-center justify-center">
-            <Truck className="w-5 h-5 text-primary-foreground" />
-          </div>
+          <img src={xciLogo.url} alt="XCI" className="w-12 h-12 rounded-md object-cover" />
           <div>
-            <h1 className="font-semibold text-lg text-sidebar-foreground">{t('sidebar.appName')}</h1>
-            <p className="text-xs text-muted-foreground">{t('sidebar.appSubtitle')}</p>
+            <h1 className="font-semibold text-lg text-sidebar-accent-foreground">{t('sidebar.appName')}</h1>
+            <p className="text-xs text-sidebar-foreground">{t('sidebar.appSubtitle')}</p>
           </div>
         </div>
       </SidebarHeader>
@@ -125,6 +127,9 @@ export function AppSidebar() {
                     <NavLink to={item.url} className="flex items-center gap-3 px-3 py-2.5 rounded-lg transition-colors">
                       <item.icon className="w-5 h-5" />
                       <span>{t(item.titleKey)}</span>
+                      {item.url === "/maintenance" && openTickets > 0 && (
+                        <span className="ml-auto rounded-full bg-warning px-2 py-0.5 text-xs font-semibold text-white tabular">{openTickets}</span>
+                      )}
                     </NavLink>
                   </SidebarMenuButton>
                 </SidebarMenuItem>

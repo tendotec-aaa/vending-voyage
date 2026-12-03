@@ -1,73 +1,41 @@
-# Welcome to your Lovable project
+# VendRoute ERP
 
-## Project info
+[Español](README.es.md)
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+Vending-route ERP for capsule and toy machines, built for field teams in Guayaquil, Ecuador. It covers routes, visit reports, warehouse stock, assembly of goods, purchasing, sales and profitability, with role-based access. The interface is in Spanish by default.
 
-## How can I edit this code?
+## Who uses it
+Admin · Accountant · Route Operator · Warehouse Manager — see [Roles and permissions](docs/en/02-roles-and-permissions.md).
 
-There are several ways of editing your application.
+## Features
+| Feature | Guide |
+|---------|-------|
+| Admin and operator dashboards (KPIs, stale spots, pending issues) | [Dashboards](docs/en/03-features/dashboards.md) |
+| Visit reports prefilled from routes | [Visit reports](docs/en/03-features/visit-reports.md) |
+| Routes and refill reconciliation | [Routes](docs/en/03-features/routes.md) |
+| Inventory valuation vs. Warehouse (Bodega) | [Inventory & warehouse](docs/en/03-features/inventory-warehouse.md) |
+| Ensamblar Mercadería (assembly orders) | [Assembly](docs/en/03-features/assembly.md) |
+| Suppliers, purchases, sales | [Supply chain](docs/en/03-features/supply-chain.md) |
+| Machines, setups, locations, spots | [Machines & locations](docs/en/03-features/machines-locations.md) |
+| Analytics and profitability | [Insights](docs/en/03-features/insights.md) |
+| Maintenance tickets and notifications | [Maintenance](docs/en/03-features/maintenance.md) |
+| Signup, onboarding, users, settings | [Users & onboarding](docs/en/03-features/users-onboarding.md) |
 
-**Use Lovable**
+## Reference
+[Architecture](docs/en/01-architecture.md) · [Database](docs/en/04-database.md) · [Edge functions](docs/en/05-edge-functions.md) · [Translations](docs/en/06-i18n.md) · [Page reference](docs/en/07-page-reference.md) · [Development](docs/en/08-development.md) · [User manuals](docs/en/09-user-manuals.md) · [Glossary & FAQ](docs/en/10-glossary-faq.md) · [Security & roadmap](docs/en/11-security-roadmap.md)
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## Screenshots
+_Coming soon._
 
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
+## Quick start
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+npm install
+npm run dev   # http://localhost:8080
 ```
+Set `VITE_SUPABASE_URL`, `VITE_SUPABASE_PUBLISHABLE_KEY` and `VITE_SUPABASE_PROJECT_ID` in `.env`, then sign in. Details in [Development](docs/en/08-development.md).
 
-**Edit a file directly in GitHub**
+## Tech stack
+React + Vite + TypeScript, Tailwind + shadcn/ui, React Query, i18next, Supabase.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+## Ownership
+Private project. All rights reserved by the owner. See [CHANGELOG](CHANGELOG.md) and [CONTRIBUTING](CONTRIBUTING.md).

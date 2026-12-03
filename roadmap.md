@@ -1,0 +1,3 @@
+- [x] Finish documentation overhaul (READMEs, CHANGELOG, CONTRIBUTING, AGENTS.md)
+- [x] XCI brand: colours, logo, sidebar, sign-in screens
+- [ ] XCI later phases: sidebar regrouping, breadcrumbs, dashboard/visit/profitability redesigns, skeletons

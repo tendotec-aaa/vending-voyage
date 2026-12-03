@@ -5,6 +5,7 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
+import xciLogo from "@/assets/xci-logo.png.asset.json";
 import { useToast } from '@/hooks/use-toast';
 import { Loader2, LogIn } from 'lucide-react';
 import { z } from 'zod';
@@ -64,8 +65,11 @@ export default function Login() {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-background px-4">
-      <Card className="w-full max-w-md">
+    <div className="min-h-screen flex items-center justify-center bg-gradient-brand px-4 py-8">
+      <Card className="w-full max-w-md overflow-hidden shadow-xl">
+        <div className="bg-gradient-brand flex justify-center py-4">
+          <img src={xciLogo.url} alt="XCI" className="h-20 w-20 rounded-md object-cover" />
+        </div>
         <CardHeader className="space-y-1">
           <CardTitle className="text-2xl font-bold text-center">{t('auth.welcomeBack')}</CardTitle>
           <CardDescription className="text-center">
