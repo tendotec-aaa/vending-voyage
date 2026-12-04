@@ -17,13 +17,13 @@
 _Zero DB migrations — fast, low-token UI/route fixes._
 **Recommended Model:** `Flash` (fast, low-cost — small, isolated UI/guard edits with clear file paths).
 
-- [ ] **P1-1 — Hide Assembly button for non-Admin/Accountant** (`src/pages/Warehouse.tsx`)
+- [x] **P1-1 — Hide Assembly button for non-Admin/Accountant** (`src/pages/Warehouse.tsx`)
   - Gate *"Ensamblar Mercadería"* (`/warehouse/assembly/new`) behind `isAdmin || isAccountant` to match `RequireRole` in `src/App.tsx`.
-- [ ] **P1-2 — Guard Route Reconciliation tab** (`src/pages/RouteDetail.tsx`)
+- [x] **P1-2 — Guard Route Reconciliation tab** (`src/pages/RouteDetail.tsx`)
   - Restrict `<TabsTrigger value="reconciliation">` and `<TabsContent value="reconciliation">` to `hasFinancialAccess` (`admin` or `accountant`).
-- [ ] **P1-3 — Gate Setup dropdown in Spot Detail** (`src/pages/SpotDetail.tsx`)
+- [x] **P1-3 — Gate Setup dropdown in Spot Detail** (`src/pages/SpotDetail.tsx`)
   - Change Setup `<Select>` visibility from `isAdmin` to `isAdmin && isEditing` so Setup can only be changed when Admin activates Edit mode.
-- [ ] **P1-4 — Spot auto-naming `#1, #2, #3` + optional suffix** (`src/pages/Locations.tsx`, `src/pages/SpotDetail.tsx`)
+- [x] **P1-4 — Spot auto-naming `#1, #2, #3` + optional suffix** (`src/pages/Locations.tsx`, `src/pages/SpotDetail.tsx`)
   - On location creation, name generated spots `#1`, `#2`, `#3` instead of `Spot 1`, `Spot 2`, `Spot 3`.
   - Allow an optional custom name suffix that always appears after the number (e.g., `#1 - Diagonal al Boleteria Coactur`).
 

@@ -192,7 +192,7 @@ export default function Locations() {
       if (error) throw error;
       if (totalSpotsNum > 0 && data) {
         const spotsToCreate = Array.from({ length: totalSpotsNum }, (_, i) => ({
-          location_id: data.id, name: `Spot ${i + 1}`, status: "active" as const,
+          location_id: data.id, name: `#${i + 1}`, status: "active" as const,
         }));
         await supabase.from("spots").insert(spotsToCreate);
       }

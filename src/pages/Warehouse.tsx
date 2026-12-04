@@ -92,7 +92,7 @@ export default function Warehouse() {
               isUnloading={isUnloading}
             />
           )}
-          {!isViewOnly && (
+          {(isAdmin || isAccountant) && (
             <Button variant="outline" onClick={() => navigate("/warehouse/assembly/new")}>
               <Wrench className="mr-2 h-4 w-4" />
               {t('warehouse.assemble')}

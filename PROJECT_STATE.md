@@ -19,9 +19,9 @@
 | **Routes & Reconciliation** | `/routes`, `/routes/:id` | Live | ~85% | Auto-driver for non-admins, status lifecycle, Reconciliation tab (variance >20% red, accuracy %, under-fill >30% amber warning). Gap: `/routes/:id` lacks `RequireRole` guard. |
 | **Warehouse (Bodega)** | `/warehouse` (`/operator/inventory` redirects here) | Live | ~95% | Operational stock counts & adjustments, Low Stock/In Stock status, Admin-only Add Item. |
 | **Inventory Valuation** | `/inventory`, `/inventory/:id` | Live | ~95% | Admin/Accountant only; financial stock valuation & CPP (weighted average cost). |
-| **Assembly (Ensamble)** | `/warehouse/assembly/new` | Live | ~85% | Converts components → finished goods (`assemblies`, `assembly_components`). Gap: Button visible to Operators/Warehouse Managers even though route is Admin/Accountant only. |
+| **Assembly (Ensamble)** | `/warehouse/assembly/new` | Live | ~90% | Converts components → finished goods (`assemblies`, `assembly_components`). Button gated to Admin/Accountant (`isAdmin || isAccountant`). |
 | **Supply Chain** | `/suppliers`, `/purchases`, `/sales` (+ `:id`, `/new`) | Live | ~90% | Suppliers, purchase orders with line/global fee allocation to CPP, sales orders (`create_sales_order`). |
-| **Machines, Setups & Locations** | `/machines`, `/setups`, `/locations`, `/spots` (+ `:id`) | Live | ~95% | Full asset hierarchy (`Location → Spot → Machine → Slots`) + reusable Setups. |
+| **Machines, Setups & Locations** | `/machines`, `/setups`, `/locations`, `/spots` (+ `:id`) | Live | ~95% | Full asset hierarchy (`Location → Spot → Machine → Slots`) + reusable Setups. Spots auto-named `#1, #2, #3`; Setup dropdown gated to `isAdmin && isEditing`. |
 | **Insights & Analytics** | `/analytics`, `/insights/profitability`, `/insights/items`, `/insights/spots` | Live | ~85% | Revenue/COGS/expenses/overhead profitability, item margins, spot health. |
 | **Maintenance & Notifications** | `/maintenance`, `/notifications` | Live | ~95% | Tickets (`pending → in_progress → completed`, 4 priorities) + user/role `system_notifications`. |
 | **Users, Security & Settings** | `/users`, `/users/:id`, `/company`, `/admin/operators`, `/admin/security`, `/settings` | Live | ~90% | User activation, auto Route Operator role, multi-location assignments, language switcher. |

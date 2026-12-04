@@ -271,7 +271,7 @@ export default function SpotDetail() {
           <CardHeader>
             <div className="flex items-center justify-between">
               <CardTitle>Setup</CardTitle>
-              {isAdmin && (
+              {isAdmin && isEditing && (
                 <Select value={currentSetup?.id || "none"} onValueChange={(v) => assignSetup.mutate(v)}>
                   <SelectTrigger className="w-48"><SelectValue placeholder="Assign setup" /></SelectTrigger>
                   <SelectContent>
